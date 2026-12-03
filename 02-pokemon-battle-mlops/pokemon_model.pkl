@@ -1,1 +1,2 @@
-
+import joblib
+joblib.dump(model, "pokemon_model.pkl")
